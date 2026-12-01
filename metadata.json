@@ -1,0 +1,6 @@
+{
+  "name": "WallCraft",
+  "description": "Offline wallpaper studio to capture, crop, preview, organize, and apply home and lock screen wallpapers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
